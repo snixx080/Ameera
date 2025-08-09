@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>A Letter to Ameera</title>
+  <style>
+    :root{
+      --bg1: #fff5f7;
+      --bg2: #fffaf0;
+      --card: #fff;
+      --accent: #ff6b8a;
+      --text: #111827;
+      --muted: #6b7280;
+    }
+    *{box-sizing:border-box}
+    body{margin:0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background: linear-gradient(135deg,var(--bg1),var(--bg2)); color:var(--text); display:flex; align-items:center; justify-content:center; min-height:100vh; padding:24px;}
+    .wrap{max-width:900px; width:100%;}
+    .card{background:var(--card); border-radius:18px; padding:36px; box-shadow: 0 20px 40px rgba(15,23,42,0.08); border:1px solid rgba(0,0,0,0.04); position:relative; overflow:hidden;}
+    .confetti{position:absolute; inset:0; pointer-events:none; opacity:0.25; mix-blend-mode:screen;}
+    header{display:flex; align-items:center; gap:14px;}
+    .logo{width:68px; height:68px; border-radius:50%; background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.8), rgba(255,255,255,0.3)), linear-gradient(180deg,#ff9fb3,#ff6b8a); display:flex; align-items:center; justify-content:center; box-shadow: 0 8px 30px rgba(255,107,138,0.12);}
+    .logo svg{width:36px; height:36px; transform:translateY(1px);}
+    h1{font-size:28px; margin:0; letter-spacing:-0.2px;}
+    p.lead{margin:8px 0 18px 0; color:var(--muted);}
+    .letter{background: linear-gradient(180deg, rgba(255,245,247,0.9), rgba(255,250,240,0.9)); padding:22px; border-radius:12px; border:1px solid rgba(0,0,0,0.03); line-height:1.7; font-size:17px; color:var(--text);}
+    .letter p{margin:12px 0;}
+    .actions{display:flex; gap:10px; margin-top:18px; align-items:center;}
+    .btn{background:var(--accent); color:white; border:none; padding:10px 14px; border-radius:10px; cursor:pointer; font-weight:700; box-shadow: 0 8px 30px rgba(255,107,138,0.12);}
+    .btn.ghost{background:transparent; color:var(--accent); border:1px solid rgba(255,107,138,0.16); box-shadow:none; font-weight:700;}
+    .small{font-size:13px; color:var(--muted); margin-top:12px;}
+    footer{margin-top:20px; font-size:13px; color:var(--muted); display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;}
+    /* mobile */
+    @media (max-width:600px){ .card{padding:20px} h1{font-size:22px} .logo{width:56px; height:56px} .letter{font-size:16px} }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" role="main" aria-label="A letter to Ameera">
+      <div class="confetti" aria-hidden="true">
+        <!-- subtle hearts background as SVG -->
+        <svg width="100%" height="100%" viewBox="0 0 800 600" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#ffd5df"/><stop offset="1" stop-color="#ffe9f0"/></linearGradient>
+          </defs>
+          <g fill="url(#g1)"><path d="M30 100 C20 70 60 40 90 60 C120 40 160 70 150 100 C140 140 90 160 90 160 C90 160 40 140 30 100Z" transform="translate(50 20) scale(1.8)"/>
+          <path d="M30 100 C20 70 60 40 90 60 C120 40 160 70 150 100 C140 140 90 160 90 160 C90 160 40 140 30 100Z" transform="translate(600 10) scale(1.2)"/>
+          <path d="M30 100 C20 70 60 40 90 60 C120 40 160 70 150 100 C140 140 90 160 90 160 C90 160 40 140 30 100Z" transform="translate(380 340) scale(2)"/></g>
+        </svg>
+      </div>
+
+      <header>
+        <div class="logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 21s-7.5-4.9-9-8.1C0.7 8.4 5 5 7.5 7.3 9 8.9 12 11 12 11s3-2.1 4.5-3.7C19 5 23.3 8.4 21 12.9 19.5 16.1 12 21 12 21z" fill="#fff"/>
+          </svg>
+        </div>
+        <div>
+          <h1>A Letter to Ameera</h1>
+          <p class="lead">A message from the heart. Read it, then decide for yourself.</p>
+        </div>
+      </header>
+
+      <article class="letter" id="letter">
+        <p>Ameera,</p>
+        <p>I know I have made mistakes and I know that today you may not feel the same as before, but I cannot let you go without telling you what is still in my heart. You have been one of the most beautiful parts of my life, not just because of the way you made me smile, but because of the person you are, kind, strong, and unforgettable.</p>
+        <p>I am sorry for the moments I hurt you or made you feel unappreciated. I wish I could go back and change them, but what I can do now is promise that my care for you is real and will always be. Even if life takes us in different directions, I want you to know that you will always have a place in my heart.</p>
+        <p>I love you, Ameera. I love you for the little things you did without even realizing, for the way you made ordinary days feel special, for the way you became my safe place. This is not just a memory for me, it is a feeling that will stay, no matter what happens.</p>
+        <p>I am not asking for anything, I am not trying to pressure you, I just needed you to know that I will always wish you happiness, whether that happiness is with me or not. You are unforgettable, and I am grateful that I ever got to love you.</p>
+        <p style="margin-top:10px; font-weight:700;">With all my heart,</p>
+        <p style="margin-top:4px; font-weight:700;">Yassin</p>
+      </article>
+
+      <div class="actions">
+        <button class="btn" id="copyBtn">Copy message</button>
+        <button class="btn ghost" id="downloadBtn">Download text file</button>
+        <button class="btn ghost" id="shareBtn">Get link instructions</button>
+      </div>
+
+      <div class="small" id="status" aria-live="polite"></div>
+
+      <footer>
+        <div>Tip: edit nothing and let it speak for you, or copy and personalize before you send.</div>
+        <div>Made with care</div>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    // copy functionality
+    const copyBtn = document.getElementById('copyBtn');
+    const downloadBtn = document.getElementById('downloadBtn');
+    const shareBtn = document.getElementById('shareBtn');
+    const letter = document.getElementById('letter');
+    const status = document.getElementById('status');
+
+    function getText(){
+      // get innerText of article keeping paragraphs
+      return Array.from(letter.querySelectorAll('p')).map(p => p.innerText.trim()).join('\n\n');
+    }
+
+    copyBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(getText());
+        status.textContent = 'Copied to clipboard.';
+        setTimeout(()=> status.textContent = '', 3000);
+      } catch (e) {
+        status.textContent = 'Unable to copy. You can select the text and copy manually.';
+      }
+    });
+
+    downloadBtn.addEventListener('click', () => {
+      const blob = new Blob([getText()], {type: 'text/plain;charset=utf-8'});
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'a-letter-to-ameera.txt';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      status.textContent = 'Downloaded.';
+      setTimeout(()=> status.textContent = '', 3000);
+    });
+
+    shareBtn.addEventListener('click', () => {
+      // GitHub Pages instructions quick popup
+      alert('To make this permanent and get a link, upload this file to GitHub and enable GitHub Pages. I can guide you step by step.');
+    });
+  </script>
+</body>
+</html>
